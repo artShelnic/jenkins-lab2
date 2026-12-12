@@ -7,3 +7,7 @@ plugins {
 application {
     mainClass = 'Main'
 }
+
+launch4j {
+    mainClassName = 'Main'
+}
