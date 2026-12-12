@@ -10,4 +10,6 @@ application {
 
 launch4j {
     mainClassName = 'Main'
+    outfile = 'myapp.exe'
+    headerType = 'console'
 }
